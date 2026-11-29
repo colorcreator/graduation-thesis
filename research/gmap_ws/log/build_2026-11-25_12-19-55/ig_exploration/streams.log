@@ -1,0 +1,24 @@
+[0.457s] Invoking command in '/home/koyamatomoki/research/gmap_ws/build/ig_exploration': PYTHONPATH=/home/koyamatomoki/research/gmap_ws/build/ig_exploration/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/koyamatomoki/research/gmap_ws/install/ig_exploration/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/koyamatomoki/research/gmap_ws/build/ig_exploration/build --no-deps symlink_data
+[0.588s] running develop
+[0.663s] running egg_info
+[0.663s] creating ig_exploration.egg-info
+[0.663s] writing ig_exploration.egg-info/PKG-INFO
+[0.663s] writing dependency_links to ig_exploration.egg-info/dependency_links.txt
+[0.663s] writing entry points to ig_exploration.egg-info/entry_points.txt
+[0.663s] writing requirements to ig_exploration.egg-info/requires.txt
+[0.663s] writing top-level names to ig_exploration.egg-info/top_level.txt
+[0.663s] writing manifest file 'ig_exploration.egg-info/SOURCES.txt'
+[0.664s] reading manifest file 'ig_exploration.egg-info/SOURCES.txt'
+[0.664s] writing manifest file 'ig_exploration.egg-info/SOURCES.txt'
+[0.665s] running build_ext
+[0.665s] Creating /home/koyamatomoki/research/gmap_ws/install/ig_exploration/lib/python3.10/site-packages/ig-exploration.egg-link (link to .)
+[0.665s] Installing gmapping_entropy script to /home/koyamatomoki/research/gmap_ws/install/ig_exploration/lib/ig_exploration
+[0.666s] 
+[0.666s] Installed /home/koyamatomoki/research/gmap_ws/build/ig_exploration
+[0.666s] running symlink_data
+[0.666s] creating /home/koyamatomoki/research/gmap_ws/install/ig_exploration/share/ament_index
+[0.666s] creating /home/koyamatomoki/research/gmap_ws/install/ig_exploration/share/ament_index/resource_index
+[0.666s] creating /home/koyamatomoki/research/gmap_ws/install/ig_exploration/share/ament_index/resource_index/packages
+[0.666s] symbolically linking /home/koyamatomoki/research/gmap_ws/build/ig_exploration/resource/ig_exploration -> /home/koyamatomoki/research/gmap_ws/install/ig_exploration/share/ament_index/resource_index/packages
+[0.666s] symbolically linking /home/koyamatomoki/research/gmap_ws/build/ig_exploration/package.xml -> /home/koyamatomoki/research/gmap_ws/install/ig_exploration/share/ig_exploration
+[0.682s] Invoked command in '/home/koyamatomoki/research/gmap_ws/build/ig_exploration' returned '0': PYTHONPATH=/home/koyamatomoki/research/gmap_ws/build/ig_exploration/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/koyamatomoki/research/gmap_ws/install/ig_exploration/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/koyamatomoki/research/gmap_ws/build/ig_exploration/build --no-deps symlink_data

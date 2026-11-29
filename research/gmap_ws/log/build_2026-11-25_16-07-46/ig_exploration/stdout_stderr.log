@@ -1,0 +1,16 @@
+running develop
+running egg_info
+writing ig_exploration.egg-info/PKG-INFO
+writing dependency_links to ig_exploration.egg-info/dependency_links.txt
+writing entry points to ig_exploration.egg-info/entry_points.txt
+writing requirements to ig_exploration.egg-info/requires.txt
+writing top-level names to ig_exploration.egg-info/top_level.txt
+reading manifest file 'ig_exploration.egg-info/SOURCES.txt'
+writing manifest file 'ig_exploration.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/koyamatomoki/research/gmap_ws/install/ig_exploration/lib/python3.10/site-packages/ig-exploration.egg-link (link to .)
+Installing frontiers script to /home/koyamatomoki/research/gmap_ws/install/ig_exploration/lib/ig_exploration
+Installing gmapping_entropy script to /home/koyamatomoki/research/gmap_ws/install/ig_exploration/lib/ig_exploration
+
+Installed /home/koyamatomoki/research/gmap_ws/build/ig_exploration
+running symlink_data

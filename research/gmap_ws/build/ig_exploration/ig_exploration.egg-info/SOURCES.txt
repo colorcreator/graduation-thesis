@@ -1,0 +1,16 @@
+package.xml
+setup.cfg
+setup.py
+ig_exploration/__init__.py
+ig_exploration/frontier_node.py
+ig_exploration/gmapping_entropy_node.py
+ig_exploration/ig_core.py
+ig_exploration/info_gain_node.py
+ig_exploration.egg-info/PKG-INFO
+ig_exploration.egg-info/SOURCES.txt
+ig_exploration.egg-info/dependency_links.txt
+ig_exploration.egg-info/entry_points.txt
+ig_exploration.egg-info/requires.txt
+ig_exploration.egg-info/top_level.txt
+ig_exploration.egg-info/zip-safe
+resource/ig_exploration

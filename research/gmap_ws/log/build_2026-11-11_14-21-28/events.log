@@ -1,0 +1,363 @@
+[0.000000] (-) TimerEvent: {}
+[0.000317] (openslam_gmapping) JobQueued: {'identifier': 'openslam_gmapping', 'dependencies': OrderedDict()}
+[0.000346] (slam_gmapping) JobQueued: {'identifier': 'slam_gmapping', 'dependencies': OrderedDict([('openslam_gmapping', '/home/koyamatomoki/research/gmap_ws/install/openslam_gmapping')])}
+[0.000366] (openslam_gmapping) JobStarted: {'identifier': 'openslam_gmapping'}
+[0.004874] (openslam_gmapping) JobProgress: {'identifier': 'openslam_gmapping', 'progress': 'cmake'}
+[0.005194] (openslam_gmapping) Command: {'cmd': ['/usr/bin/cmake', '/home/koyamatomoki/research/gmap_ws/src/slam_gmapping/openslam_gmapping', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/koyamatomoki/research/gmap_ws/install/openslam_gmapping'], 'cwd': '/home/koyamatomoki/research/gmap_ws/build/openslam_gmapping', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'koyamatomoki'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/koyamatomoki'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/koyamatomoki/research/gmap_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('SYSTEMD_EXEC_PID', '49899'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1003/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/koyamatomoki/anaconda3'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'koyamatomoki'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'koyamatomoki'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/koyamatomoki/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/emlab-Alienware-x16-R2:@/tmp/.ICE-unix/2354,unix/emlab-Alienware-x16-R2:/tmp/.ICE-unix/2354'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/0601f418_d87d_4a9b_8aaa_bad52edd22ee'), ('XDG_RUNTIME_DIR', '/run/user/1003'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1003/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.224'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1003/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/koyamatomoki/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1003/gnupg/S.gpg-agent:0:1'), ('_CONDA_EXE', '/home/koyamatomoki/anaconda3/bin/conda'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/koyamatomoki/research/gmap_ws/build/openslam_gmapping'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/koyamatomoki/anaconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.096893] (openslam_gmapping) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.099846] (-) TimerEvent: {}
+[0.157999] (openslam_gmapping) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.164116] (openslam_gmapping) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.199975] (-) TimerEvent: {}
+[0.221334] (openslam_gmapping) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.227467] (openslam_gmapping) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.228214] (openslam_gmapping) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.228783] (openslam_gmapping) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.231694] (openslam_gmapping) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.294009] (openslam_gmapping) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.300034] (-) TimerEvent: {}
+[0.301127] (openslam_gmapping) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.301377] (openslam_gmapping) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.301781] (openslam_gmapping) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.305125] (openslam_gmapping) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.400138] (-) TimerEvent: {}
+[0.433728] (openslam_gmapping) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.477205] (openslam_gmapping) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.500212] (-) TimerEvent: {}
+[0.546453] (openslam_gmapping) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.553049] (openslam_gmapping) StdoutLine: {'line': b'-- Generating done\n'}
+[0.554951] (openslam_gmapping) StdoutLine: {'line': b'-- Build files have been written to: /home/koyamatomoki/research/gmap_ws/build/openslam_gmapping\n'}
+[0.558353] (openslam_gmapping) CommandEnded: {'returncode': 0}
+[0.558783] (openslam_gmapping) JobProgress: {'identifier': 'openslam_gmapping', 'progress': 'build'}
+[0.559525] (openslam_gmapping) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/koyamatomoki/research/gmap_ws/build/openslam_gmapping', '--', '-j22', '-l22'], 'cwd': '/home/koyamatomoki/research/gmap_ws/build/openslam_gmapping', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'koyamatomoki'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/koyamatomoki'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/koyamatomoki/research/gmap_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('SYSTEMD_EXEC_PID', '49899'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1003/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/koyamatomoki/anaconda3'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'koyamatomoki'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'koyamatomoki'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/koyamatomoki/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/emlab-Alienware-x16-R2:@/tmp/.ICE-unix/2354,unix/emlab-Alienware-x16-R2:/tmp/.ICE-unix/2354'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/0601f418_d87d_4a9b_8aaa_bad52edd22ee'), ('XDG_RUNTIME_DIR', '/run/user/1003'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1003/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.224'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1003/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/koyamatomoki/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1003/gnupg/S.gpg-agent:0:1'), ('_CONDA_EXE', '/home/koyamatomoki/anaconda3/bin/conda'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/koyamatomoki/research/gmap_ws/build/openslam_gmapping'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/koyamatomoki/anaconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.596900] (openslam_gmapping) StdoutLine: {'line': b'[  4%] \x1b[32mBuilding CXX object utils/CMakeFiles/utils.dir/stat.cpp.o\x1b[0m\n'}
+[0.597238] (openslam_gmapping) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding CXX object utils/CMakeFiles/utils.dir/movement.cpp.o\x1b[0m\n'}
+[0.597352] (openslam_gmapping) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding CXX object sensor/sensor_base/CMakeFiles/sensor_base.dir/sensor.cpp.o\x1b[0m\n'}
+[0.597386] (openslam_gmapping) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding CXX object sensor/sensor_base/CMakeFiles/sensor_base.dir/sensorreading.cpp.o\x1b[0m\n'}
+[0.600242] (-) TimerEvent: {}
+[0.700559] (-) TimerEvent: {}
+[0.727132] (openslam_gmapping) StdoutLine: {'line': b'[ 22%] \x1b[32m\x1b[1mLinking CXX static library libsensor_base.a\x1b[0m\n'}
+[0.756409] (openslam_gmapping) StdoutLine: {'line': b'[ 22%] Built target sensor_base\n'}
+[0.770111] (openslam_gmapping) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding CXX object sensor/sensor_range/CMakeFiles/sensor_range.dir/rangereading.cpp.o\x1b[0m\n'}
+[0.772333] (openslam_gmapping) StdoutLine: {'line': b'[ 31%] \x1b[32mBuilding CXX object sensor/sensor_range/CMakeFiles/sensor_range.dir/rangesensor.cpp.o\x1b[0m\n'}
+[0.772522] (openslam_gmapping) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object sensor/sensor_odometry/CMakeFiles/sensor_odometry.dir/odometryreading.cpp.o\x1b[0m\n'}
+[0.772596] (openslam_gmapping) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object sensor/sensor_odometry/CMakeFiles/sensor_odometry.dir/odometrysensor.cpp.o\x1b[0m\n'}
+[0.774348] (openslam_gmapping) StdoutLine: {'line': b'[ 45%] \x1b[32m\x1b[1mLinking CXX static library libutils.a\x1b[0m\n'}
+[0.800687] (-) TimerEvent: {}
+[0.802196] (openslam_gmapping) StdoutLine: {'line': b'[ 45%] Built target utils\n'}
+[0.900801] (-) TimerEvent: {}
+[0.928302] (openslam_gmapping) StdoutLine: {'line': b'[ 50%] \x1b[32m\x1b[1mLinking CXX static library libsensor_odometry.a\x1b[0m\n'}
+[0.954330] (openslam_gmapping) StdoutLine: {'line': b'[ 50%] Built target sensor_odometry\n'}
+[1.000928] (-) TimerEvent: {}
+[1.011351] (openslam_gmapping) StdoutLine: {'line': b'[ 54%] \x1b[32m\x1b[1mLinking CXX static library libsensor_range.a\x1b[0m\n'}
+[1.038556] (openslam_gmapping) StdoutLine: {'line': b'[ 54%] Built target sensor_range\n'}
+[1.052303] (openslam_gmapping) StdoutLine: {'line': b'[ 59%] \x1b[32mBuilding CXX object scanmatcher/CMakeFiles/scanmatcher.dir/eig3.cpp.o\x1b[0m\n'}
+[1.052542] (openslam_gmapping) StdoutLine: {'line': b'[ 63%] \x1b[32mBuilding CXX object scanmatcher/CMakeFiles/scanmatcher.dir/scanmatcherprocessor.cpp.o\x1b[0m\n'}
+[1.052661] (openslam_gmapping) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding CXX object scanmatcher/CMakeFiles/scanmatcher.dir/smmap.cpp.o\x1b[0m\n'}
+[1.052744] (openslam_gmapping) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding CXX object scanmatcher/CMakeFiles/scanmatcher.dir/scanmatcher.cpp.o\x1b[0m\n'}
+[1.101037] (-) TimerEvent: {}
+[1.201415] (-) TimerEvent: {}
+[1.301680] (-) TimerEvent: {}
+[1.401907] (-) TimerEvent: {}
+[1.502192] (-) TimerEvent: {}
+[1.602514] (-) TimerEvent: {}
+[1.699420] (openslam_gmapping) StdoutLine: {'line': b'[ 77%] \x1b[32m\x1b[1mLinking CXX static library libscanmatcher.a\x1b[0m\n'}
+[1.702576] (-) TimerEvent: {}
+[1.723888] (openslam_gmapping) StdoutLine: {'line': b'[ 77%] Built target scanmatcher\n'}
+[1.740592] (openslam_gmapping) StdoutLine: {'line': b'[ 81%] \x1b[32mBuilding CXX object gridfastslam/CMakeFiles/gridfastslam.dir/gfsreader.cpp.o\x1b[0m\n'}
+[1.740891] (openslam_gmapping) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding CXX object gridfastslam/CMakeFiles/gridfastslam.dir/gridslamprocessor_tree.cpp.o\x1b[0m\n'}
+[1.740925] (openslam_gmapping) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding CXX object gridfastslam/CMakeFiles/gridfastslam.dir/gridslamprocessor.cpp.o\x1b[0m\n'}
+[1.741278] (openslam_gmapping) StdoutLine: {'line': b'[ 95%] \x1b[32mBuilding CXX object gridfastslam/CMakeFiles/gridfastslam.dir/motionmodel.cpp.o\x1b[0m\n'}
+[1.802703] (-) TimerEvent: {}
+[1.903044] (-) TimerEvent: {}
+[2.003366] (-) TimerEvent: {}
+[2.103696] (-) TimerEvent: {}
+[2.204029] (-) TimerEvent: {}
+[2.304409] (-) TimerEvent: {}
+[2.404860] (-) TimerEvent: {}
+[2.460825] (openslam_gmapping) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX static library libgridfastslam.a\x1b[0m\n'}
+[2.485385] (openslam_gmapping) StdoutLine: {'line': b'[100%] Built target gridfastslam\n'}
+[2.492904] (openslam_gmapping) CommandEnded: {'returncode': 0}
+[2.493594] (openslam_gmapping) JobProgress: {'identifier': 'openslam_gmapping', 'progress': 'install'}
+[2.498551] (openslam_gmapping) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/koyamatomoki/research/gmap_ws/build/openslam_gmapping'], 'cwd': '/home/koyamatomoki/research/gmap_ws/build/openslam_gmapping', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'koyamatomoki'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/koyamatomoki'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/koyamatomoki/research/gmap_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('SYSTEMD_EXEC_PID', '49899'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1003/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/koyamatomoki/anaconda3'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'koyamatomoki'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'koyamatomoki'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/koyamatomoki/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/emlab-Alienware-x16-R2:@/tmp/.ICE-unix/2354,unix/emlab-Alienware-x16-R2:/tmp/.ICE-unix/2354'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/0601f418_d87d_4a9b_8aaa_bad52edd22ee'), ('XDG_RUNTIME_DIR', '/run/user/1003'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1003/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.224'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1003/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/koyamatomoki/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1003/gnupg/S.gpg-agent:0:1'), ('_CONDA_EXE', '/home/koyamatomoki/anaconda3/bin/conda'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/koyamatomoki/research/gmap_ws/build/openslam_gmapping'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/koyamatomoki/anaconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[2.504643] (openslam_gmapping) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[2.504898] (-) TimerEvent: {}
+[2.505072] (openslam_gmapping) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[2.505347] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/lib/libgridfastslam.a\n'}
+[2.511240] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/lib/libscanmatcher.a\n'}
+[2.517790] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/lib/libsensor_base.a\n'}
+[2.524400] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/share/openslam_gmapping/environment/library_path.sh\n'}
+[2.531481] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/share/openslam_gmapping/environment/library_path.dsv\n'}
+[2.538571] (openslam_gmapping) StdoutLine: {'line': b'-- Up-to-date symlink: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/share/openslam_gmapping/environment/library_path.sh\n'}
+[2.538671] (openslam_gmapping) StdoutLine: {'line': b'-- Up-to-date symlink: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/share/openslam_gmapping/environment/library_path.dsv\n'}
+[2.538852] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/lib/libsensor_odometry.a\n'}
+[2.545801] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/lib/libsensor_range.a\n'}
+[2.551152] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/lib/libutils.a\n'}
+[2.558578] (openslam_gmapping) StdoutLine: {'line': b'-- Up-to-date symlink: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/share/openslam_gmapping/environment/library_path.sh\n'}
+[2.558784] (openslam_gmapping) StdoutLine: {'line': b'-- Up-to-date symlink: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/share/openslam_gmapping/environment/library_path.dsv\n'}
+[2.558977] (openslam_gmapping) StdoutLine: {'line': b'-- Up-to-date symlink: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/share/openslam_gmapping/environment/library_path.sh\n'}
+[2.559027] (openslam_gmapping) StdoutLine: {'line': b'-- Up-to-date symlink: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/share/openslam_gmapping/environment/library_path.dsv\n'}
+[2.559703] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/include//gmapping/grid/accessstate.h\n'}
+[2.566824] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/include//gmapping/grid/array2d.h\n'}
+[2.573988] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/include//gmapping/grid/harray2d.h\n'}
+[2.580582] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/include//gmapping/grid/map.h\n'}
+[2.588673] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/include//gmapping/gridfastslam/gridslamprocessor.h\n'}
+[2.595389] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/include//gmapping/gridfastslam/gridslamprocessor.hxx\n'}
+[2.602080] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/include//gmapping/gridfastslam/motionmodel.h\n'}
+[2.605017] (-) TimerEvent: {}
+[2.609176] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/include//gmapping/log/configuration.h\n'}
+[2.615451] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/include//gmapping/log/sensorlog.h\n'}
+[2.620419] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/include//gmapping/particlefilter/particlefilter.h\n'}
+[2.627069] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/include//gmapping/scanmatcher/icp.h\n'}
+[2.633579] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/include//gmapping/scanmatcher/scanmatcher.h\n'}
+[2.640367] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/include//gmapping/scanmatcher/smmap.h\n'}
+[2.647271] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/include//gmapping/sensor/sensor_base/sensor.h\n'}
+[2.652243] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/include//gmapping/sensor/sensor_base/sensorreading.h\n'}
+[2.659250] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/include//gmapping/sensor/sensor_odometry/odometryreading.h\n'}
+[2.665888] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/include//gmapping/sensor/sensor_odometry/odometrysensor.h\n'}
+[2.672311] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/include//gmapping/sensor/sensor_range/rangereading.h\n'}
+[2.678993] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/include//gmapping/sensor/sensor_range/rangesensor.h\n'}
+[2.686067] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/include//gmapping/utils/autoptr.h\n'}
+[2.690942] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/include//gmapping/utils/commandline.h\n'}
+[2.697237] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/include//gmapping/utils/gvalues.h\n'}
+[2.703844] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/include//gmapping/utils/macro_params.h\n'}
+[2.705085] (-) TimerEvent: {}
+[2.707977] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/include//gmapping/utils/point.h\n'}
+[2.715570] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/include//gmapping/utils/stat.h\n'}
+[2.722400] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/share/ament_index/resource_index/package_run_dependencies/openslam_gmapping\n'}
+[2.727476] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/share/ament_index/resource_index/parent_prefix_path/openslam_gmapping\n'}
+[2.734443] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/share/openslam_gmapping/environment/ament_prefix_path.sh\n'}
+[2.741092] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/share/openslam_gmapping/environment/ament_prefix_path.dsv\n'}
+[2.747983] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/share/openslam_gmapping/environment/path.sh\n'}
+[2.754600] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/share/openslam_gmapping/environment/path.dsv\n'}
+[2.760647] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/share/openslam_gmapping/local_setup.bash\n'}
+[2.768616] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/share/openslam_gmapping/local_setup.sh\n'}
+[2.775126] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/share/openslam_gmapping/local_setup.zsh\n'}
+[2.780828] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/share/openslam_gmapping/local_setup.dsv\n'}
+[2.787649] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/share/openslam_gmapping/package.dsv\n'}
+[2.793969] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/share/ament_index/resource_index/packages/openslam_gmapping\n'}
+[2.799992] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/share/openslam_gmapping/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[2.805157] (-) TimerEvent: {}
+[2.807769] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/share/openslam_gmapping/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[2.812502] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/share/openslam_gmapping/cmake/openslam_gmappingConfig.cmake\n'}
+[2.818998] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/share/openslam_gmapping/cmake/openslam_gmappingConfig-version.cmake\n'}
+[2.826929] (openslam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/share/openslam_gmapping/package.xml\n'}
+[2.834736] (openslam_gmapping) CommandEnded: {'returncode': 0}
+[2.846389] (openslam_gmapping) JobEnded: {'identifier': 'openslam_gmapping', 'rc': 0}
+[2.847003] (slam_gmapping) JobStarted: {'identifier': 'slam_gmapping'}
+[2.850830] (slam_gmapping) JobProgress: {'identifier': 'slam_gmapping', 'progress': 'cmake'}
+[2.851581] (slam_gmapping) Command: {'cmd': ['/usr/bin/cmake', '/home/koyamatomoki/research/gmap_ws/src/slam_gmapping/slam_gmapping', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/koyamatomoki/research/gmap_ws/install/slam_gmapping'], 'cwd': '/home/koyamatomoki/research/gmap_ws/build/slam_gmapping', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'koyamatomoki'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/koyamatomoki'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/koyamatomoki/research/gmap_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('SYSTEMD_EXEC_PID', '49899'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1003/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/koyamatomoki/anaconda3'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'koyamatomoki'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'koyamatomoki'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/koyamatomoki/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/emlab-Alienware-x16-R2:@/tmp/.ICE-unix/2354,unix/emlab-Alienware-x16-R2:/tmp/.ICE-unix/2354'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/0601f418_d87d_4a9b_8aaa_bad52edd22ee'), ('XDG_RUNTIME_DIR', '/run/user/1003'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1003/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.224'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1003/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/koyamatomoki/research/gmap_ws/install/openslam_gmapping:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/koyamatomoki/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1003/gnupg/S.gpg-agent:0:1'), ('_CONDA_EXE', '/home/koyamatomoki/anaconda3/bin/conda'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/koyamatomoki/research/gmap_ws/build/slam_gmapping'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/koyamatomoki/anaconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/koyamatomoki/research/gmap_ws/install/openslam_gmapping:/opt/ros/humble')]), 'shell': False}
+[2.893530] (slam_gmapping) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[2.905239] (-) TimerEvent: {}
+[2.929483] (slam_gmapping) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[2.933871] (slam_gmapping) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[2.987028] (slam_gmapping) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[2.991452] (slam_gmapping) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[2.991619] (slam_gmapping) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[2.991877] (slam_gmapping) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[2.993762] (slam_gmapping) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[3.005307] (-) TimerEvent: {}
+[3.058304] (slam_gmapping) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[3.064640] (slam_gmapping) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[3.064897] (slam_gmapping) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[3.065295] (slam_gmapping) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[3.066992] (slam_gmapping) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[3.105384] (-) TimerEvent: {}
+[3.166791] (slam_gmapping) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[3.201610] (slam_gmapping) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[3.205450] (-) TimerEvent: {}
+[3.217434] (slam_gmapping) StdoutLine: {'line': b'-- Found std_msgs: 4.9.2 (/opt/ros/humble/share/std_msgs/cmake)\n'}
+[3.241729] (slam_gmapping) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[3.244907] (slam_gmapping) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[3.250189] (slam_gmapping) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[3.258966] (slam_gmapping) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[3.269158] (slam_gmapping) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[3.286098] (slam_gmapping) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.2 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[3.305120] (slam_gmapping) StdoutLine: {'line': b'-- Found tf2: 0.25.24 (/opt/ros/humble/share/tf2/cmake)\n'}
+[3.305523] (-) TimerEvent: {}
+[3.311446] (slam_gmapping) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.24 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[3.353000] (slam_gmapping) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[3.354883] (slam_gmapping) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[3.405655] (-) TimerEvent: {}
+[3.423736] (slam_gmapping) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[3.439857] (slam_gmapping) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[3.464289] (slam_gmapping) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[3.470095] (slam_gmapping) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[3.505749] (-) TimerEvent: {}
+[3.526025] (slam_gmapping) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[3.526344] (slam_gmapping) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[3.588493] (slam_gmapping) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[3.589492] (slam_gmapping) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[3.605822] (-) TimerEvent: {}
+[3.663773] (slam_gmapping) StdoutLine: {'line': b'-- Found tf2_geometry_msgs: 0.25.24 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)\n'}
+[3.671657] (slam_gmapping) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[3.672437] (slam_gmapping) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[3.672570] (slam_gmapping) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[3.674187] (slam_gmapping) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.2 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[3.687683] (slam_gmapping) StdoutLine: {'line': b'-- Found visualization_msgs: 4.9.2 (/opt/ros/humble/share/visualization_msgs/cmake)\n'}
+[3.699951] (slam_gmapping) StdoutLine: {'line': b'-- Found openslam_gmapping: 0.1.2 (/home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/share/openslam_gmapping/cmake)\n'}
+[3.701363] (slam_gmapping) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[3.705915] (-) TimerEvent: {}
+[3.753253] (slam_gmapping) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[3.753575] (slam_gmapping) StdoutLine: {'line': b'-- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/koyamatomoki/research/gmap_ws/src/slam_gmapping/slam_gmapping/include>\n'}
+[3.753621] (slam_gmapping) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[3.753680] (slam_gmapping) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[3.753944] (slam_gmapping) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[3.754223] (slam_gmapping) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[3.754729] (slam_gmapping) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[3.754779] (slam_gmapping) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[3.755018] (slam_gmapping) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[3.755655] (slam_gmapping) StdoutLine: {'line': b'-- Configuring done\n'}
+[3.763799] (slam_gmapping) StdoutLine: {'line': b'-- Generating done\n'}
+[3.766617] (slam_gmapping) StdoutLine: {'line': b'-- Build files have been written to: /home/koyamatomoki/research/gmap_ws/build/slam_gmapping\n'}
+[3.772931] (slam_gmapping) CommandEnded: {'returncode': 0}
+[3.773370] (slam_gmapping) JobProgress: {'identifier': 'slam_gmapping', 'progress': 'build'}
+[3.773579] (slam_gmapping) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/koyamatomoki/research/gmap_ws/build/slam_gmapping', '--', '-j22', '-l22'], 'cwd': '/home/koyamatomoki/research/gmap_ws/build/slam_gmapping', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'koyamatomoki'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/koyamatomoki'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/koyamatomoki/research/gmap_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('SYSTEMD_EXEC_PID', '49899'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1003/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/koyamatomoki/anaconda3'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'koyamatomoki'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'koyamatomoki'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/koyamatomoki/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/emlab-Alienware-x16-R2:@/tmp/.ICE-unix/2354,unix/emlab-Alienware-x16-R2:/tmp/.ICE-unix/2354'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/0601f418_d87d_4a9b_8aaa_bad52edd22ee'), ('XDG_RUNTIME_DIR', '/run/user/1003'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1003/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.224'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1003/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/koyamatomoki/research/gmap_ws/install/openslam_gmapping:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/koyamatomoki/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1003/gnupg/S.gpg-agent:0:1'), ('_CONDA_EXE', '/home/koyamatomoki/anaconda3/bin/conda'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/koyamatomoki/research/gmap_ws/build/slam_gmapping'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/koyamatomoki/anaconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/koyamatomoki/research/gmap_ws/install/openslam_gmapping:/opt/ros/humble')]), 'shell': False}
+[3.806108] (-) TimerEvent: {}
+[3.812148] (slam_gmapping) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/slam_gmapping_node.dir/rclcpp_components/node_main_slam_gmapping_node.cpp.o\x1b[0m\n'}
+[3.815145] (slam_gmapping) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/slam_gmapping.dir/src/slam_gmapping.cpp.o\x1b[0m\n'}
+[3.906230] (-) TimerEvent: {}
+[4.006559] (-) TimerEvent: {}
+[4.106861] (-) TimerEvent: {}
+[4.207167] (-) TimerEvent: {}
+[4.307418] (-) TimerEvent: {}
+[4.407725] (-) TimerEvent: {}
+[4.507986] (-) TimerEvent: {}
+[4.608203] (-) TimerEvent: {}
+[4.708456] (-) TimerEvent: {}
+[4.808736] (-) TimerEvent: {}
+[4.909096] (-) TimerEvent: {}
+[5.009479] (-) TimerEvent: {}
+[5.109877] (-) TimerEvent: {}
+[5.210237] (-) TimerEvent: {}
+[5.310579] (-) TimerEvent: {}
+[5.326826] (slam_gmapping) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:9\x1b[m\x1b[K,\n'}
+[5.327064] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/koyamatomoki/research/gmap_ws/src/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45\x1b[m\x1b[K,\n'}
+[5.327139] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/koyamatomoki/research/gmap_ws/src/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24\x1b[m\x1b[K:\n'}
+[5.327206] (slam_gmapping) StderrLine: {'line': b'\x1b[01m\x1b[K/home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/include/gmapping/particlefilter/particlefilter.h:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kvoid rle(OutputIterator&, const Iterator&, const Iterator&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[5.327296] (slam_gmapping) StderrLine: {'line': b'\x1b[01m\x1b[K/home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/include/gmapping/particlefilter/particlefilter.h:140:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kthis \xe2\x80\x98\x1b[01m\x1b[Kif\x1b[m\x1b[K\xe2\x80\x99 clause does not guard... [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmisleading-indentation\x07-Wmisleading-indentation\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[5.327370] (slam_gmapping) StderrLine: {'line': b'  140 |         \x1b[01;35m\x1b[Kif\x1b[m\x1b[K (count>0)\n'}
+[5.327429] (slam_gmapping) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~\x1b[m\x1b[K\n'}
+[5.327485] (slam_gmapping) StderrLine: {'line': b'\x1b[01m\x1b[K/home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/include/gmapping/particlefilter/particlefilter.h:142:17:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K...this statement, but the latter is misleadingly indented as if it were guarded by the \xe2\x80\x98\x1b[01m\x1b[Kif\x1b[m\x1b[K\xe2\x80\x99\n'}
+[5.327545] (slam_gmapping) StderrLine: {'line': b'  142 |                 \x1b[01;36m\x1b[Kout\x1b[m\x1b[K++;\n'}
+[5.327601] (slam_gmapping) StderrLine: {'line': b'      |                 \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[5.341482] (slam_gmapping) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/include/gmapping/scanmatcher/scanmatcher.h:5\x1b[m\x1b[K,\n'}
+[5.341682] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:15\x1b[m\x1b[K,\n'}
+[5.341758] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/koyamatomoki/research/gmap_ws/src/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45\x1b[m\x1b[K,\n'}
+[5.341823] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/koyamatomoki/research/gmap_ws/src/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24\x1b[m\x1b[K:\n'}
+[5.341906] (slam_gmapping) StderrLine: {'line': b'\x1b[01m\x1b[K/home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/include/gmapping/scanmatcher/smmap.h:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KGMapping::PointAccumulator::PointAccumulator(int)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[5.341971] (slam_gmapping) StderrLine: {'line': b'\x1b[01m\x1b[K/home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/include/gmapping/scanmatcher/smmap.h:17:30:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ki\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[5.342042] (slam_gmapping) StderrLine: {'line': b'   17 |         PointAccumulator(\x1b[01;35m\x1b[Kint i\x1b[m\x1b[K): acc(0,0), n(0), visits(0){assert(i==-1);}\n'}
+[5.342103] (slam_gmapping) StderrLine: {'line': b'      |                          \x1b[01;35m\x1b[K~~~~^\x1b[m\x1b[K\n'}
+[5.410707] (-) TimerEvent: {}
+[5.511066] (-) TimerEvent: {}
+[5.611431] (-) TimerEvent: {}
+[5.711830] (-) TimerEvent: {}
+[5.812181] (-) TimerEvent: {}
+[5.818497] (slam_gmapping) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX executable slam_gmapping_node\x1b[0m\n'}
+[5.890670] (slam_gmapping) StdoutLine: {'line': b'[ 75%] Built target slam_gmapping_node\n'}
+[5.912297] (-) TimerEvent: {}
+[6.012637] (-) TimerEvent: {}
+[6.112991] (-) TimerEvent: {}
+[6.213342] (-) TimerEvent: {}
+[6.313699] (-) TimerEvent: {}
+[6.414047] (-) TimerEvent: {}
+[6.514396] (-) TimerEvent: {}
+[6.614726] (-) TimerEvent: {}
+[6.715064] (-) TimerEvent: {}
+[6.815428] (-) TimerEvent: {}
+[6.915730] (-) TimerEvent: {}
+[7.016076] (-) TimerEvent: {}
+[7.116458] (-) TimerEvent: {}
+[7.216805] (-) TimerEvent: {}
+[7.317161] (-) TimerEvent: {}
+[7.417512] (-) TimerEvent: {}
+[7.517850] (-) TimerEvent: {}
+[7.618189] (-) TimerEvent: {}
+[7.718527] (-) TimerEvent: {}
+[7.818906] (-) TimerEvent: {}
+[7.919264] (-) TimerEvent: {}
+[8.019613] (-) TimerEvent: {}
+[8.119981] (-) TimerEvent: {}
+[8.220307] (-) TimerEvent: {}
+[8.320723] (-) TimerEvent: {}
+[8.421058] (-) TimerEvent: {}
+[8.521351] (-) TimerEvent: {}
+[8.621555] (-) TimerEvent: {}
+[8.721801] (-) TimerEvent: {}
+[8.822114] (-) TimerEvent: {}
+[8.922445] (-) TimerEvent: {}
+[9.022724] (-) TimerEvent: {}
+[9.122997] (-) TimerEvent: {}
+[9.223251] (-) TimerEvent: {}
+[9.323532] (-) TimerEvent: {}
+[9.423885] (-) TimerEvent: {}
+[9.524236] (-) TimerEvent: {}
+[9.624589] (-) TimerEvent: {}
+[9.724940] (-) TimerEvent: {}
+[9.825276] (-) TimerEvent: {}
+[9.925608] (-) TimerEvent: {}
+[10.025941] (-) TimerEvent: {}
+[10.126282] (-) TimerEvent: {}
+[10.226728] (-) TimerEvent: {}
+[10.327057] (-) TimerEvent: {}
+[10.427431] (-) TimerEvent: {}
+[10.527767] (-) TimerEvent: {}
+[10.628110] (-) TimerEvent: {}
+[10.728447] (-) TimerEvent: {}
+[10.828767] (-) TimerEvent: {}
+[10.929090] (-) TimerEvent: {}
+[11.029447] (-) TimerEvent: {}
+[11.129791] (-) TimerEvent: {}
+[11.230133] (-) TimerEvent: {}
+[11.330480] (-) TimerEvent: {}
+[11.430849] (-) TimerEvent: {}
+[11.531186] (-) TimerEvent: {}
+[11.631541] (-) TimerEvent: {}
+[11.731882] (-) TimerEvent: {}
+[11.832247] (-) TimerEvent: {}
+[11.932611] (-) TimerEvent: {}
+[12.032956] (-) TimerEvent: {}
+[12.133312] (-) TimerEvent: {}
+[12.233687] (-) TimerEvent: {}
+[12.334062] (-) TimerEvent: {}
+[12.434402] (-) TimerEvent: {}
+[12.534735] (-) TimerEvent: {}
+[12.635091] (-) TimerEvent: {}
+[12.735467] (-) TimerEvent: {}
+[12.835796] (-) TimerEvent: {}
+[12.936138] (-) TimerEvent: {}
+[12.946532] (slam_gmapping) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX shared library libslam_gmapping.so\x1b[0m\n'}
+[13.036245] (-) TimerEvent: {}
+[13.136519] (-) TimerEvent: {}
+[13.196492] (slam_gmapping) StdoutLine: {'line': b'[100%] Built target slam_gmapping\n'}
+[13.206341] (slam_gmapping) CommandEnded: {'returncode': 0}
+[13.206863] (slam_gmapping) JobProgress: {'identifier': 'slam_gmapping', 'progress': 'install'}
+[13.207112] (slam_gmapping) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/koyamatomoki/research/gmap_ws/build/slam_gmapping'], 'cwd': '/home/koyamatomoki/research/gmap_ws/build/slam_gmapping', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'koyamatomoki'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/koyamatomoki/research/gmap_ws/install/openslam_gmapping/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/koyamatomoki'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/koyamatomoki/research/gmap_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('SYSTEMD_EXEC_PID', '49899'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1003/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/koyamatomoki/anaconda3'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'koyamatomoki'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'koyamatomoki'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/koyamatomoki/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/emlab-Alienware-x16-R2:@/tmp/.ICE-unix/2354,unix/emlab-Alienware-x16-R2:/tmp/.ICE-unix/2354'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/0601f418_d87d_4a9b_8aaa_bad52edd22ee'), ('XDG_RUNTIME_DIR', '/run/user/1003'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1003/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.224'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1003/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/koyamatomoki/research/gmap_ws/install/openslam_gmapping:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/koyamatomoki/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1003/gnupg/S.gpg-agent:0:1'), ('_CONDA_EXE', '/home/koyamatomoki/anaconda3/bin/conda'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/koyamatomoki/research/gmap_ws/build/slam_gmapping'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/koyamatomoki/anaconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/koyamatomoki/research/gmap_ws/install/openslam_gmapping:/opt/ros/humble')]), 'shell': False}
+[13.212757] (slam_gmapping) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[13.213045] (slam_gmapping) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[13.213200] (slam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/slam_gmapping/lib/slam_gmapping/slam_gmapping_node\n'}
+[13.219686] (slam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/slam_gmapping/lib/libslam_gmapping.so\n'}
+[13.227060] (slam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/slam_gmapping/share/slam_gmapping/launch/slam_gmapping.launch.py\n'}
+[13.233584] (slam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/slam_gmapping/share/slam_gmapping/config/slam_gmapping.yaml\n'}
+[13.236599] (-) TimerEvent: {}
+[13.240451] (slam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/slam_gmapping/share/ament_index/resource_index/package_run_dependencies/slam_gmapping\n'}
+[13.245830] (slam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/slam_gmapping/share/ament_index/resource_index/parent_prefix_path/slam_gmapping\n'}
+[13.252611] (slam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/slam_gmapping/share/slam_gmapping/environment/ament_prefix_path.sh\n'}
+[13.259091] (slam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/slam_gmapping/share/slam_gmapping/environment/ament_prefix_path.dsv\n'}
+[13.264120] (slam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/slam_gmapping/share/slam_gmapping/environment/path.sh\n'}
+[13.270942] (slam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/slam_gmapping/share/slam_gmapping/environment/path.dsv\n'}
+[13.276741] (slam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/slam_gmapping/share/slam_gmapping/local_setup.bash\n'}
+[13.282222] (slam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/slam_gmapping/share/slam_gmapping/local_setup.sh\n'}
+[13.287793] (slam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/slam_gmapping/share/slam_gmapping/local_setup.zsh\n'}
+[13.293645] (slam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/slam_gmapping/share/slam_gmapping/local_setup.dsv\n'}
+[13.300198] (slam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/slam_gmapping/share/slam_gmapping/package.dsv\n'}
+[13.304720] (slam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/slam_gmapping/share/ament_index/resource_index/packages/slam_gmapping\n'}
+[13.309101] (slam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/slam_gmapping/share/ament_index/resource_index/rclcpp_components/slam_gmapping\n'}
+[13.316999] (slam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/slam_gmapping/share/slam_gmapping/cmake/slam_gmappingConfig.cmake\n'}
+[13.322971] (slam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/slam_gmapping/share/slam_gmapping/cmake/slam_gmappingConfig-version.cmake\n'}
+[13.328266] (slam_gmapping) StdoutLine: {'line': b'-- Symlinking: /home/koyamatomoki/research/gmap_ws/install/slam_gmapping/share/slam_gmapping/package.xml\n'}
+[13.336660] (-) TimerEvent: {}
+[13.337112] (slam_gmapping) CommandEnded: {'returncode': 0}
+[13.347970] (slam_gmapping) JobEnded: {'identifier': 'slam_gmapping', 'rc': 0}
+[13.348308] (-) EventReactorShutdown: {}

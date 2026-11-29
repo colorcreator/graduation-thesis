@@ -1,0 +1,5 @@
+[console_scripts]
+frontiers = ig_exploration.frontier_node:main
+gmapping_entropy = ig_exploration.gmapping_entropy_node:main
+info_gain = ig_exploration.info_gain_node:main
+
